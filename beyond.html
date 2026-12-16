@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond work · Vanessa Talaroc</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%234E5D46'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23B8964E' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23F7F3EA'%3EVT%3C/text%3E%3C/svg%3E">
+
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@700,800,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBF1EF}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.go,.btn{font-family:Satoshi,'Plus Jakarta Sans',Inter,system-ui,sans-serif}h1{font-weight:800!important}
+a{color:#3A0F18;text-decoration:none}a:hover{color:#8E2A3E}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1px solid #EBCFCB;border-radius:8px;background:#FFF8F7;font-size:14px;font-weight:500;color:#3A0F18}
+.chip i{width:8px;height:8px;border-radius:2px;background:#B5CC22}
+.photo{display:flex;flex-direction:column;border:1px solid #EBCFCB;border-radius:14px;background:#FFF8F7;overflow:hidden}
+.go{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:999px;background:#6B1E2E;color:#FBF1EF!important;font-weight:600;box-shadow:0 0 0 2px #C9DF3A;transition:background .2s,transform .2s}
+.go:hover{background:#8E2A3E;transform:scale(1.03)}
+@keyframes fadeup{from{opacity:0;transform:translateY(18px)}}
+h1{animation:fadeup .7s ease-out both}
+.js .reveal,.js .box,.js .grp,.js .stat,.js .sq,.js .card{opacity:0;transform:translateY(18px);transition:opacity .6s ease-out,transform .6s ease-out}
+.js .reveal.in,.js .box.in,.js .grp.in,.js .stat.in,.js .sq.in,.js .card.in{opacity:1;transform:none}
+.js .sq.in:hover{transform:scale(1.03)}
+@media (prefers-reduced-motion: reduce){h1,.reveal,.box,.grp,.stat,.sq,.card,.lead,.ctas,.hl{animation:none!important}}
+.sq{display:flex;flex-direction:column;border:1px solid #EBCFCB;border-radius:16px;background:#FFF8F7;overflow:hidden;box-shadow:0 10px 26px rgba(107,30,46,.10);transition:transform .3s ease-out,box-shadow .3s}
+.sq:hover{transform:scale(1.03);box-shadow:0 18px 36px rgba(107,30,46,.18)}
+.sq-frame{width:100%;aspect-ratio:1 / 1;overflow:hidden}
+.sq-frame img{width:100%;height:100%;object-fit:cover;display:block;animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.1) translate(-2%,-2%)}}
+@media (prefers-reduced-motion: reduce){.sq-frame img{animation:none}}
+@media (max-width:600px){h1{font-size:34px!important}}
+</style>
+<script>
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded',function(){
+  var els=document.querySelectorAll('.reveal,.box,.grp,.stat,.sq,.card');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+});
+</script>
+</head>
+<body>
+<div style="box-sizing: border-box; width: 100%; min-height: 100%; background: #FBF1EF; font-family: Inter, system-ui, sans-serif; color: #3A0F18">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 40px 72px; box-sizing: border-box">
+
+<nav style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 26px 0; border-bottom: 1px solid #EDD3CF">
+<a href="index.html" style="font-size: 15px; font-weight: 700; letter-spacing: 0.06em">VANESSA TALAROC</a>
+<a href="index.html" class="go" style="font-size: 14px">← Back to home</a>
+</nav>
+
+<section style="display: flex; flex-direction: column; gap: 14px; padding: 56px 0 36px; max-width: 680px">
+<h1 style="font-size: 42px; font-weight: 700; letter-spacing: -0.02em">Beyond work</h1>
+<p style="font-size: 17px; color: #6E4A50; line-height: 1.65">I love traveling to local destinations around the Philippines. Coffee shops are my favourite little breaks: a new spot helps me refresh and come back with a clear head. And my peace? The sea, nature, and that quiet moment on a flight.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px"><span class="chip"><i></i>Local travel</span><span class="chip"><i></i>Coffee shops</span><span class="chip"><i></i>The sea</span><span class="chip"><i></i>Nature</span><span class="chip"><i></i>Flights</span></div>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px">
+<div class="sq"><div class="sq-frame"><img src="sq-cafe.jpg" alt="Vanessa smiling at a coffee shop with her laptop"></div><div style="padding: 14px 16px"><p style="font-size: 15px; font-weight: 600">Coffee shop breaks</p><p style="font-size: 13.5px; color: #7D5A60">New spot, fresh mind</p></div></div>
+<div class="sq"><div class="sq-frame"><img src="sq-night.jpg" alt="Laptop at night with the Philippines sign behind"></div><div style="padding: 14px 16px"><p style="font-size: 15px; font-weight: 600">Work from anywhere</p><p style="font-size: 13.5px; color: #7D5A60">Remote nights, local views</p></div></div>
+<div class="sq"><div class="sq-frame"><img src="sq-taal.jpg" alt="Vanessa at a lakeside viewpoint"></div><div style="padding: 14px 16px"><p style="font-size: 15px; font-weight: 600">Peace in nature</p><p style="font-size: 13.5px; color: #7D5A60">Sea, sky and views</p></div></div>
+<div class="sq"><div class="sq-frame"><img src="sq-travel.jpg" alt="Vanessa in a hotel lobby with her suitcase"></div><div style="padding: 14px 16px"><p style="font-size: 15px; font-weight: 600">Off to the next trip</p><p style="font-size: 13.5px; color: #7D5A60">Flights and new places</p></div></div>
+</div>
+
+</div>
+</div>
+</body>
+</html>
